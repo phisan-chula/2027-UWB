@@ -1,1 +1,33 @@
-# 2027-UWB
+# UWB Anchor Network Adjustment for Underground Navigation
+
+Simulation and 2D geodetic network adjustment of Ultra-Wideband (UWB) anchors installed along a U-shaped underground corridor using inter-anchor distance observations.
+
+The network is adjusted using weighted nonlinear least squares, assuming a UWB ranging standard deviation of 0.20 m and a gyro azimuth standard deviation of 60″.
+
+## Network Adjustment Results
+
+![UWB Anchor Network – Four Solutions](RESULT/anchor_net_4_solutions.svg)
+
+## Comparison of Four Solutions
+
+| Solution | Network constraints | Max. 1σ semi-major axis |
+|---|---|---:|
+| 1. Free Network | No fixed anchors | 13.978 m |
+| 2. Fixed A01 | Fixed A01L and A01R | 27.555 m |
+| 3. Fixed A01 and A15 | Fixed anchors at both ends | 5.364 m |
+| 4. Fixed A01 + Gyro | Fixed A01L/R with three gyro azimuth observations | 5.884 m |
+
+- **Top-left:** Free network adjustment with weak transverse geometry.
+- **Top-right:** Single-end control, showing substantial uncertainty propagation along the U-shaped corridor.
+- **Bottom-left:** Both-end control, significantly improving network precision.
+- **Bottom-right:** Gyro-assisted adjustment, improving network geometry without requiring fixed coordinates at the far end.
+
+Green lines represent observed UWB distances, blue dots represent free anchors, red triangles represent fixed anchors, and orange ellipses represent 1σ positional uncertainty at true scale (×1).
+
+## Conclusion
+
+UWB inter-anchor ranging alone provides weak transverse positioning precision in elongated underground corridors. Additional surveyed control points or independent gyro azimuth observations significantly improve network precision.
+
+Gyro-assisted adjustment is particularly promising for underground network extensions where end-point control is unavailable.
+
+The error ellipses represent estimated precision, not independently validated positioning accuracy.
