@@ -1,4 +1,4 @@
-# UWB Anchor Network Adjustment for Underground Navigation
+# Self-Calibrating UWB Anchor Networks for Navigation in Long Corridors and Open-Traverse Configurations
 
 **Author:** Associate Professor Dr.-Ing. Phisan Santitamnont  
 Chulalongkorn University, Bangkok, Thailand
