@@ -1,5 +1,8 @@
 # UWB Anchor Network Adjustment for Underground Navigation
 
+**Author:** Associate Professor Dr.-Ing. Phisan Santitamnont  
+Chulalongkorn University, Bangkok, Thailand
+
 Simulation and 2D geodetic network adjustment of Ultra-Wideband (UWB) anchors installed along a U-shaped underground corridor using inter-anchor distance observations.
 
 ## UWB Corridor 3D Visualization
