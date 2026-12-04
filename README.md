@@ -5,6 +5,18 @@ Chulalongkorn University, Bangkok, Thailand
 
 Simulation and 2D geodetic network adjustment of Ultra-Wideband (UWB) anchors installed along a U-shaped underground corridor using inter-anchor distance observations.
 
+## Introduction
+
+Reliable positioning in GNSS-denied underground corridors requires an accurately calibrated Ultra-Wideband (UWB) anchor network. This research investigates geodetic self-calibration using inter-anchor ranging and gyro azimuth observations, with particular emphasis on weak network geometry and uncertainty propagation in long corridors and open traverses.
+
+![Self-calibration and joint adjustment of UWB anchor networks using stop-and-go mobile tags](Self-calibrating%20of%20UWB%20ranging%20network%20and%20Joint%20anchor%20from%20stop%26go%20UWB%20tags.png)
+
+### Upcoming Research: Joint Adjustment of UWB Anchor Networks and Mobile Tag Trajectories
+
+The next phase will integrate anchor-to-anchor ranging with additional tag-to-anchor ranging observations collected along a stop-and-go mobile UWB tag trajectory. The permanent anchor coordinates and temporary tag positions will be estimated simultaneously through weighted least-squares network adjustment.
+
+The objective is to investigate whether mobile tag observations improve network redundancy, geometric strength and anchor coordinate precision, particularly in the transverse direction of elongated underground corridors. The potential benefits of different trajectories and supplementary gyro or odometry constraints will be evaluated against the existing anchor-only solutions.
+
 ## UWB Corridor 3D Visualization
 
 ![UWB U-Corridor 3D Visualization](RESULT/uwb_u_corridor_3d.png)
