@@ -9,9 +9,12 @@ Simulation and 2D geodetic network adjustment of Ultra-Wideband (UWB) anchors in
 
 Reliable positioning in GNSS-denied underground corridors requires an accurately calibrated Ultra-Wideband (UWB) anchor network. This research investigates geodetic self-calibration using inter-anchor ranging and gyro azimuth observations, with particular emphasis on weak network geometry and uncertainty propagation in long corridors and open traverses.
 
-## UWB Corridor 3D Visualization
+<p align="center">
+  <a href="Surveying%20Gyro%20Instrument%20Comparison.png"><img src="Surveying%20Gyro%20Instrument%20Comparison.png" width="45%" alt="Surveying gyro instrument comparison"></a>
+  <a href="RESULT/uwb_u_corridor_3d.png"><img src="RESULT/uwb_u_corridor_3d.png" width="45%" alt="3D visualization of the UWB underground corridor"></a>
+</p>
 
-![UWB U-Corridor 3D Visualization](RESULT/uwb_u_corridor_3d.png)
+<p align="center"><em>Gyro surveying instruments (left) and UWB corridor network (right). Click either image to view it at full size.</em></p>
 
 
 The network is adjusted using weighted nonlinear least squares, assuming a UWB ranging standard deviation of 0.20 m and a gyro azimuth standard deviation of 60″.
