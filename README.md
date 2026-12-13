@@ -71,13 +71,13 @@ A rigid **1.000 m dual-UWB measurement bar**, equipped with two UWB tags and a c
 
 #### Geometric constraints and joint network adjustment
 
-Let the two tag positions at stop $k$ be $\mathbf{t}_{k,1}$ and $\mathbf{t}_{k,2}$, and let $\mathbf{a}_i$ denote anchor $i$. The following observation equations are introduced in addition to the inter-anchor ranges:
+At each stop, the two tag positions and the surrounding anchor positions are estimated jointly. The following geometric models are introduced in addition to the inter-anchor ranges:
 
-| Observation | Geometric model |
+| Observation | Geometric Model |
 |---|---|
-| Tag-to-anchor range | $r_{ki,j} = \lVert\mathbf{a}_i-\mathbf{t}_{k,j}\rVert + \varepsilon_{ki,j}$ |
-| Fixed baseline length | $\lVert\mathbf{t}_{k,2}-\mathbf{t}_{k,1}\rVert = L_0 \approx 1.000\,\mathrm{m}$ |
-| Levelled baseline (3D extension) | $z_{k,2}-z_{k,1} \approx 0$ |
+| Tag-to-anchor range | Measured range = Euclidean distance between the tag and anchor + ranging error |
+| Fixed baseline length | Distance between Tag 1 and Tag 2 = 1.000 m (nominal calibrated baseline) |
+| Levelled baseline (3D extension) | Height of Tag 2 − Height of Tag 1 ≈ 0 m |
 
 The baseline and levelling conditions should be introduced as weighted pseudo-observations using uncertainties derived from physical calibration, rather than assuming a perfectly rigid and horizontal bar. The calibrated baseline must refer to the effective antenna reference points, not merely the separation between tag housings. In 2D adjustment, the baseline provides a horizontal distance constraint; in 3D, the spirit level supplies an additional relative-height constraint.
 
